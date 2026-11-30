@@ -1,6 +1,7 @@
 class Solution {
 public:
     //Approach 2: Better approach, helped in Edit Distance Q.
+    //SAME Logic as LCS Pattern
     int dp[501][501];
     int minDistance(string word1, string word2) {
         int n=word1.length();
