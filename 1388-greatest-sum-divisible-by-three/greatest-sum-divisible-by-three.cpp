@@ -1,5 +1,6 @@
 class Solution {
 public:
+    //NOTE: 'reminder' need to calculate, instead of 'sum'
     int dp[40001][3];
     int maxSumDivThree(vector<int>& nums) {
         int n=nums.size();
